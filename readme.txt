@@ -37,3 +37,7 @@ Per funzionare bisogna però creare una posta su Aruba:
  aruba ----> pannelloAdmin e nella dasboard c'è posta ---> casella mail: crea caselle email
  crea posta: no-reply@temaita.it.
  deployare tutto e testare
+
+ A.DeSantis - 06/12/2026 ************ ok fin qui tutto fatto e pushato su git*************
+
+ ------------------------------------------------------------------
