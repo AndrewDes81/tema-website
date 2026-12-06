@@ -1,4 +1,55 @@
-<?php 
+<?php
+$formValues = [
+    'nome' => '',
+    'email' => '',
+    'telefono' => '',
+    'messaggio' => '',
+];
+$formStatus = '';
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    foreach ($formValues as $field => $value) {
+        $postedValue = $_POST[$field] ?? '';
+        $formValues[$field] = is_string($postedValue) ? trim($postedValue) : '';
+    }
+
+    $nome = $formValues['nome'];
+    $email = $formValues['email'];
+    $telefono = $formValues['telefono'];
+    $messaggio = $formValues['messaggio'];
+
+    if (
+        preg_match('/^.{2,}$/us', $nome) !== 1 ||
+        !filter_var($email, FILTER_VALIDATE_EMAIL) ||
+        !preg_match('/^[0-9]{7,15}$/', $telefono) ||
+        preg_match('/^.{10,}$/us', $messaggio) !== 1
+    ) {
+        $formStatus = 'invalid';
+    } else {
+        $corpo = "Nuova richiesta dal modulo contatti TEMA\n\n"
+            . "Nome: {$nome}\n"
+            . "Email: {$email}\n"
+            . "Telefono: {$telefono}\n\n"
+            . "Messaggio:\n{$messaggio}\n";
+        $headers = "From: TEMA <no-reply@temaita.it>\r\n"
+            . "Reply-To: {$email}\r\n"
+            . "Content-Type: text/plain; charset=UTF-8\r\n"
+            . "Content-Transfer-Encoding: 8bit";
+
+        if (mail('infotema.ap@gmail.com', 'Nuovo messaggio dal sito TEMA', $corpo, $headers)) {
+            $formStatus = 'success';
+            $formValues = array_fill_keys(array_keys($formValues), '');
+        } else {
+            error_log('Invio modulo contatti fallito tramite mail().');
+            $formStatus = 'error';
+        }
+    }
+}
+
+$escape = static function ($value) {
+    return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+};
+
 $page_title = "Contatti – TEMA";
 include 'partials/header.php'; ?>
 
@@ -67,29 +118,29 @@ include 'partials/header.php'; ?>
                     <h3 class="fw-bold mb-3">Richiedi informazioni</h3>
                     <p class="text-muted mb-4">Compila il form per ricevere assistenza tecnica o commerciale.</p>
 
-                    <form id="contattiForm" novalidate>
+                    <form id="contattiForm" method="post" action="contatti.php" novalidate>
 
                         <div class="mb-3">
                             <label class="form-label">Nome e Cognome *</label>
-                            <input type="text" class="form-control elegant-input" id="nome" required>
+                            <input type="text" class="form-control elegant-input" id="nome" name="nome" value="<?= $escape($formValues['nome']) ?>" required>
                             <div class="invalid-feedback">Inserisci il tuo nome.</div>
                         </div>
 
                         <div class="mb-3">
                             <label class="form-label">Email *</label>
-                            <input type="email" class="form-control elegant-input" id="email" required>
+                            <input type="email" class="form-control elegant-input" id="email" name="email" value="<?= $escape($formValues['email']) ?>" required>
                             <div class="invalid-feedback">Inserisci una email valida.</div>
                         </div>
 
                         <div class="mb-3">
                             <label class="form-label">Telefono *</label>
-                            <input type="tel" class="form-control elegant-input" id="telefono" required>
+                            <input type="tel" class="form-control elegant-input" id="telefono" name="telefono" value="<?= $escape($formValues['telefono']) ?>" required>
                             <div class="invalid-feedback">Inserisci un numero di telefono valido.</div>
                         </div>
 
                         <div class="mb-3">
                             <label class="form-label">Messaggio *</label>
-                            <textarea class="form-control elegant-input" id="messaggio" rows="4" required></textarea>
+                            <textarea class="form-control elegant-input" id="messaggio" name="messaggio" rows="4" required><?= $escape($formValues['messaggio']) ?></textarea>
                             <div class="invalid-feedback">Il messaggio deve contenere almeno 10 caratteri.</div>
                         </div>
 
@@ -99,10 +150,20 @@ include 'partials/header.php'; ?>
 
                     </form>
 
-                    <div id="formSuccess" class="alert-success-tema d-none mt-4">
-                        <i class="bi bi-check-circle-fill me-2"></i>
-                        Messaggio inviato correttamente! Ti risponderemo entro 24 ore.
-                    </div>
+                    <?php if ($formStatus === 'success'): ?>
+                        <div class="alert-success-tema mt-4" role="status">
+                            <i class="bi bi-check-circle-fill me-2"></i>
+                            Messaggio inviato correttamente! Ti risponderemo entro 24 ore.
+                        </div>
+                    <?php elseif ($formStatus === 'invalid'): ?>
+                        <div class="alert alert-danger mt-4" role="alert">
+                            Controlla i dati inseriti: verifica email e telefono e scrivi un messaggio di almeno 10 caratteri.
+                        </div>
+                    <?php elseif ($formStatus === 'error'): ?>
+                        <div class="alert alert-danger mt-4" role="alert">
+                            Non è stato possibile inviare il messaggio. Riprova più tardi o contattaci via email.
+                        </div>
+                    <?php endif; ?>
 
                 </div>
             </div>

@@ -30,3 +30,10 @@ Sistemamato paginacentinature-profili con le descrizioni sotto le foto
 05/09/2026
 pulizia repository, rinominato in tema-website
 --------------------------------------------------
+27/11/2026
+ho lanciato il comando con IA per sistemare la pagina contatti e farla funzionare con la posta. 
+E' stata adattata alla posta infotema.ap@gmail.com.
+Per funzionare bisogna però creare una posta su Aruba:
+ aruba ----> pannelloAdmin e nella dasboard c'è posta ---> casella mail: crea caselle email
+ crea posta: no-reply@temaita.it.
+ deployare tutto e testare
