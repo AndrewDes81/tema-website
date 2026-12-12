@@ -22,9 +22,9 @@
                 <!-- COLONNA 3: LINK -->
                 <div class="col-lg-4 mb-4">
                     <h5 class="fw-bold mb-3">Informazioni</h5>
-                    <p class="mb-1"><a href="contatti.html" class="footer-link">+ Contatti</a></p>
-                    <p class="mb-1"><a href="cookie-policy.html" class="footer-link">+ Cookie Policy</a></p>
-                    <p class="mb-1"><a href="privacy-policy.html" class="footer-link">+ Privacy Policy</a></p>
+                    <p class="mb-1"><a href="contatti.php" class="footer-link">+ Contatti</a></p>
+                    <p class="mb-1"><a href="cookie-policy.php" class="footer-link">+ Cookie Policy</a></p>
+                    <p class="mb-1"><a href="privacy-policy.php" class="footer-link">+ Privacy Policy</a></p>
                 </div>
 
             </div>
