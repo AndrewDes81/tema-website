@@ -55,6 +55,13 @@ $projects = [
         'alt' => 'Facciata contemporanea con schermature metalliche',
     ],
     [
+        'file' => 'infissi4.png',
+        'category' => 'infissi',
+        'title' => 'Portone a doppia anta ad arco',
+        'description' => 'Un ingresso su misura con finitura scura e dettagli decorativi, integrato in una facciata in pietra.',
+        'alt' => 'Portone d’ingresso a doppia anta con finitura scura in un’apertura ad arco su facciata in pietra',
+    ],
+    [
         'file' => 'progetto1.webp',
         'category' => 'progettazione',
         'title' => 'Studio tecnico di un componente',
@@ -67,6 +74,20 @@ $projects = [
         'title' => 'Elaborato tecnico per un cancello',
         'description' => 'Prospetto e dettagli costruttivi raccolti in una tavola tecnica.',
         'alt' => 'Tavola tecnica quotata di un cancello metallico',
+    ],
+    [
+        'file' => 'progetto3.jpeg',
+        'category' => 'progettazione',
+        'title' => 'Modello 3D di una struttura industriale',
+        'description' => 'Vista tridimensionale di una struttura metallica multipiano con scale, passerelle e parapetti.',
+        'alt' => 'Modello CAD tridimensionale di una struttura industriale con scale, passerelle e parapetti',
+    ],
+    [
+        'file' => 'progetto4.jpeg',
+        'category' => 'progettazione',
+        'title' => 'Elaborato tecnico di struttura metallica',
+        'description' => 'Viste multiple di una struttura in acciaio che documentano configurazione, accessi e livelli.',
+        'alt' => 'Tavola tecnica con viste di una struttura metallica multipiano e dei suoi percorsi di accesso',
     ],
     [
         'file' => 'scalaModerna.webp',

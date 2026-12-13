@@ -49,7 +49,7 @@ $seo_share_image = 'https://www.temaita.it/img/job1.webp';
             rel="stylesheet">
         <link rel="stylesheet"
             href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-        <link rel="stylesheet" href="css/style.css?v=3">
+        <link rel="stylesheet" href="css/style.css?v=4">
 
         <link rel="icon" type="image/png" href="img/favicon.png">
         <link rel="shortcut icon" href="img/favicon.ico">

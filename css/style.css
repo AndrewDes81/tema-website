@@ -297,6 +297,7 @@ h1, h2, h3, h4, h5 {
 
 .servizi-row a.service-box {
     all: unset; /* reset totale del link */
+    box-sizing: border-box;
     display: block;
     background: var(--bianco);
     border-radius: 10px;
@@ -375,20 +376,22 @@ h1, h2, h3, h4, h5 {
 }
 
 /* Responsive */
-@media (max-width: 992px) {
+@media (max-width: 1399.98px) {
     .servizi-row {
         flex-wrap: wrap;
         justify-content: center;
     }
-
-    .service-box {
-        width: 100%;
-        max-width: 350px;
-    }
 }
 
 @media (max-width: 576px) {
-    .service-box {
+    .servizi-row {
+        padding: 10px 0;
+    }
+
+    .servizi-row a.service-box {
+        flex: 1 1 100%;
+        width: 100%;
+        max-width: 350px;
         padding: 25px;
     }
 }
@@ -399,6 +402,12 @@ h1, h2, h3, h4, h5 {
 
 #portfolio-section {
     min-height: 650px;
+}
+
+@media (max-width: 991.98px) {
+    #portfolio-section {
+        min-height: 0;
+    }
 }
 
 .portfolio-header {
@@ -900,6 +909,7 @@ h1, h2, h3, h4, h5 {
 
 @media (max-width: 767.98px) {
     .service-menu {
+        position: relative;
         flex-wrap: nowrap !important;
         justify-content: flex-start !important;
         overflow-x: auto;
@@ -907,6 +917,27 @@ h1, h2, h3, h4, h5 {
         scroll-snap-type: x proximity;
         scrollbar-width: thin;
         padding: 2px 2px 8px;
+    }
+
+    .service-menu::before,
+    .service-menu::after {
+        position: absolute;
+        top: 0;
+        bottom: 8px;
+        z-index: 1;
+        width: 18px;
+        content: "";
+        pointer-events: none;
+    }
+
+    .service-menu::before {
+        left: 0;
+        background: linear-gradient(90deg, #f8f9fa, transparent);
+    }
+
+    .service-menu::after {
+        right: 0;
+        background: linear-gradient(270deg, #f8f9fa, transparent);
     }
 
     .service-menu .service-link {
