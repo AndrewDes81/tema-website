@@ -30,6 +30,19 @@ function closeImgModal() {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+    const serviceMenu = document.querySelector(".service-menu");
+    const activeService = serviceMenu && serviceMenu.querySelector(".active-service");
+
+    if (serviceMenu && activeService && window.matchMedia("(max-width: 767.98px)").matches) {
+        const sidePadding = Math.max(0, (serviceMenu.clientWidth - activeService.offsetWidth) / 2);
+        serviceMenu.style.paddingLeft = `${sidePadding}px`;
+        serviceMenu.style.paddingRight = `${sidePadding}px`;
+
+        const menuBounds = serviceMenu.getBoundingClientRect();
+        const activeBounds = activeService.getBoundingClientRect();
+        serviceMenu.scrollLeft += activeBounds.left - menuBounds.left - (menuBounds.width - activeBounds.width) / 2;
+    }
+
     const imageModal = document.getElementById("materialSampleModal");
     if (imageModal) {
         const closeButton = imageModal.querySelector(".img-modal-close");

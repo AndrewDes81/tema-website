@@ -114,16 +114,12 @@ $escape = static function ($value) {
 
 <!-- FILTRI -->
 <nav class="container mb-4" aria-label="Filtra i progetti per categoria">
-    <div class="row g-2 justify-content-center">
-        <div class="col-6 col-md-2">
-            <button type="button" class="btn btn-outline-dark w-100 filter-btn active" data-filter="all" aria-pressed="true">Tutti</button>
-        </div>
+    <div class="portfolio-filters">
+        <button type="button" class="btn btn-outline-dark filter-btn active" data-filter="all" aria-pressed="true">Tutti</button>
         <?php foreach ($categories as $key => $label): ?>
-            <div class="col-6 col-md-2">
-                <button type="button" class="btn btn-outline-dark w-100 filter-btn" data-filter="<?= $escape($key) ?>" aria-pressed="false">
-                    <?= $escape($label) ?>
-                </button>
-            </div>
+            <button type="button" class="btn btn-outline-dark filter-btn" data-filter="<?= $escape($key) ?>" aria-pressed="false">
+                <?= $escape($label) ?>
+            </button>
         <?php endforeach; ?>
     </div>
 </nav>
