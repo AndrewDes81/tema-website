@@ -46,7 +46,7 @@ include 'partials/header.php'; ?>
 
 <!-- IMMAGINE HERO -->
 <div class="container mb-5">
-    <img src="img/Foto_Materiali_Speciali/materiali-speciali-hero.png"
+    <img src="img/Foto_Materiali_Speciali/materiali-speciali-hero.webp"
         class="img-fluid rounded shadow-sm" alt="Campioni e finiture di materiali metallici speciali">
 </div>
 
@@ -330,31 +330,28 @@ include 'partials/header.php'; ?>
                             <div class="col-4">
                                 <div class="modal-swatch-box">
                                     <img
-                                        src="img/Foto_Materiali_Speciali/modal_corten/tavolozzaCorten.webp"
+                                        src="img/Foto_Materiali_Speciali/corten/corten1.jpg"
                                         class="modal-swatch" alt="" loading="lazy">
                                 </div>
-                                <p class="text-center mt-1">Ossidazione
-                                    Leggera</p>
+                                <p class="text-center mt-1">Brunito</p>
                             </div>
 
                             <div class="col-4">
                                 <div class="modal-swatch-box">
                                     <img
-                                        src="img/Foto_Materiali_Speciali/modal_corten/corten-ossidazione-media.webp"
+                                        src="img/Foto_Materiali_Speciali/corten/corten2.webp"
                                         class="modal-swatch" alt="" loading="lazy">
                                 </div>
-                                <p class="text-center mt-1">Ossidazione
-                                    Media</p>
+                                <p class="text-center mt-1">Ossidazione media</p>
                             </div>
 
                             <div class="col-4">
                                 <div class="modal-swatch-box">
                                     <img
-                                        src="img/Foto_Materiali_Speciali/modal_corten/corten-ossidazione-profonda.webp"
+                                        src="img/Foto_Materiali_Speciali/corten/corten3.webp"
                                         class="modal-swatch" alt="" loading="lazy">
                                 </div>
-                                <p class="text-center mt-1">Ossidazione
-                                    Profonda</p>
+                                <p class="text-center mt-1">Patina ossidata</p>
                             </div>
 
                         </div>
@@ -381,17 +378,16 @@ include 'partials/header.php'; ?>
                             <div class="col-4">
                                 <div class="modal-swatch-box">
                                     <img
-                                        src="img/Foto_Materiali_Speciali/modal_ottone/ottone-extra-satinato.webp"
+                                        src="img/Foto_Materiali_Speciali/ottone/ottone1.webp"
                                         class="modal-swatch" alt="" loading="lazy">
                                 </div>
-                                <p class="text-center mt-1">Extra
-                                    Satinato</p>
+                                <p class="text-center mt-1">Satinato</p>
                             </div>
 
                             <div class="col-4">
                                 <div class="modal-swatch-box">
                                     <img
-                                        src="img/Foto_Materiali_Speciali/modal_ottone/ottone-ossidato.webp"
+                                        src="img/Foto_Materiali_Speciali/ottone/ottone2.jpg"
                                         class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Ossidato</p>
@@ -400,7 +396,7 @@ include 'partials/header.php'; ?>
                             <div class="col-4">
                                 <div class="modal-swatch-box">
                                     <img
-                                        src="img/Foto_Materiali_Speciali/modal_ottone/ottone-brunito-scuro.webp"
+                                        src="img/Foto_Materiali_Speciali/ottone/ottone-brunito-delabre.webp"
                                         class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Brunito

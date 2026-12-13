@@ -44,7 +44,7 @@ include 'partials/header.php'; ?>
 
     <!-- IMMAGINE HERO -->
     <div class="container mb-5">
-        <img src="img/Foto_Centinature_Profili/centinatura-hero1.png" class="img-fluid rounded shadow-sm"
+        <img src="img/Foto_Centinature_Profili/centinatura-hero1.webp" class="img-fluid rounded shadow-sm"
             alt="Profili metallici curvati per una struttura su misura">
     </div>
 
@@ -91,8 +91,10 @@ include 'partials/header.php'; ?>
             <div class="row g-4">
                 <div class="col-md-4">
                     
-                    <img src="img/Foto_Centinature_Profili/centinatura1.png"
-                        class="img-fluid rounded shadow-sm lavori-img" alt="Profili metallici con diverse sezioni, alcuni curvati">
+                    <img src="img/Foto_Centinature_Profili/centinatura1.webp"
+                        class="img-fluid rounded shadow-sm lavori-img"
+                        alt="Profili metallici con diverse sezioni, alcuni curvati"
+                        loading="lazy" decoding="async">
                         
                         
                     <div class="work-info-box mt-3">
@@ -114,8 +116,9 @@ include 'partials/header.php'; ?>
                 
 
                 <div class="col-md-4">
-                    <img src="img/Foto_Centinature_Profili/centinatura2.jpg"
-                        class="img-fluid rounded shadow-sm lavori-img" alt="Struttura reticolare metallica ad arco">
+                    <img src="img/Foto_Centinature_Profili/centinatura2.webp"
+                        class="img-fluid rounded shadow-sm lavori-img" alt="Struttura reticolare metallica ad arco"
+                        loading="lazy" decoding="async">
                         <div class="work-info-box mt-3">
 
                         <div class="work-header">
@@ -134,8 +137,9 @@ include 'partials/header.php'; ?>
                 </div>
                 
                 <div class="col-md-4">
-                    <img src="img/Foto_Centinature_Profili/centinatura3.jpg"
-                        class="img-fluid rounded shadow-sm lavori-img" alt="Lavorazione laser su profilo metallico con scintille">
+                    <img src="img/Foto_Centinature_Profili/centinatura3.webp"
+                        class="img-fluid rounded shadow-sm lavori-img" alt="Lavorazione laser su profilo metallico con scintille"
+                        loading="lazy" decoding="async">
                     <div class="work-info-box mt-3">
 
                         <div class="work-header">

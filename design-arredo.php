@@ -104,19 +104,22 @@ include 'partials/header.php'; ?>
 
                 <div class="row g-4">
                     <div class="col-md-4">
-                        <img src="img/Foto_Design_Arredo/arredo1.png"
+                        <img src="img/Foto_Design_Arredo/arredo1.webp"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Consolle in metallo dal disegno geometrico in un interno">
+                            alt="Consolle in metallo dal disegno geometrico in un interno"
+                            loading="lazy" decoding="async">
                     </div>
                     <div class="col-md-4">
-                        <img src="img/Foto_Design_Arredo/arredo2.png"
+                        <img src="img/Foto_Design_Arredo/arredo2.webp"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Libreria metallica a parete con ripiani e vani espositivi">
+                            alt="Libreria metallica a parete con ripiani e vani espositivi"
+                            loading="lazy" decoding="async">
                     </div>
                     <div class="col-md-4">
-                        <img src="img/Foto_Design_Arredo/arredo3.png"
+                        <img src="img/Foto_Design_Arredo/arredo3.webp"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Isola da cucina con struttura geometrica in metallo">
+                            alt="Isola da cucina con struttura geometrica in metallo"
+                            loading="lazy" decoding="async">
                     </div>
                 </div>
             </div>

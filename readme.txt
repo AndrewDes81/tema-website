@@ -43,3 +43,8 @@ Per funzionare bisogna però creare una posta su Aruba:
  ------------------------------------------------------------------
  12/12/2026
  sistemato "coockie e Privacy"
+
+ -------------------------------------------------------------------
+ Accesso al sito da login :
+ Username: andreapesare
+ password: Temaita2026@

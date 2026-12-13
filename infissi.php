@@ -44,7 +44,7 @@ include 'partials/header.php'; ?>
 
     <!-- IMMAGINE HERO -->
     <div class="container mb-5">
-        <img src="img/Foto_Infissi/infissi-hero.png" class="img-fluid rounded shadow-sm" alt="Infissi metallici progettati per ambienti contemporanei">
+        <img src="img/Foto_Infissi/infissi-hero-converted.webp" class="img-fluid rounded shadow-sm" alt="Infissi metallici progettati per ambienti contemporanei">
     </div>
 
     <!-- DESCRIZIONE TECNICA -->
@@ -101,16 +101,19 @@ include 'partials/header.php'; ?>
 
             <div class="row g-4">
                 <div class="col-md-4">
-                    <img src="img/Foto_Infissi/infisso1.png" class="img-fluid rounded shadow-sm lavori-img"
-                        alt="Vetrata interna con telaio metallico e traversi geometrici">
+                    <img src="img/Foto_Infissi/infisso1.webp" class="img-fluid rounded shadow-sm lavori-img"
+                        alt="Vetrata interna con telaio metallico e traversi geometrici"
+                        loading="lazy" decoding="async">
                 </div>
                 <div class="col-md-4">
-                    <img src="img/Foto_Infissi/infisso2.png" class="img-fluid rounded shadow-sm lavori-img"
-                        alt="Porta vetrata ad arco con profili neri in un ambiente in pietra">
+                    <img src="img/Foto_Infissi/infisso2.webp" class="img-fluid rounded shadow-sm lavori-img"
+                        alt="Porta vetrata ad arco con profili neri in un ambiente in pietra"
+                        loading="lazy" decoding="async">
                 </div>
                 <div class="col-md-4">
-                    <img src="img/Foto_Infissi/infisso3.png" class="img-fluid rounded shadow-sm lavori-img"
-                        alt="Serramento metallico ad arco a tutta altezza">
+                    <img src="img/Foto_Infissi/infisso3.webp" class="img-fluid rounded shadow-sm lavori-img"
+                        alt="Serramento metallico ad arco a tutta altezza"
+                        loading="lazy" decoding="async">
                 </div>
             </div>
         </div>

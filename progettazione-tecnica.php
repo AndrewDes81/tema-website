@@ -47,7 +47,7 @@ include 'partials/header.php';?>
         <!-- IMMAGINE HERO -->
         <div class="container mb-5">
             <img
-                src="img/Foto_Progettazione_Tecnica/progettazione-tecnica-hero.png"
+                src="img/Foto_Progettazione_Tecnica/progettazione-tecnica-hero.webp"
                 class="img-fluid rounded shadow-sm" alt="Progettazione Tecnica">
         </div>
 
@@ -128,14 +128,16 @@ include 'partials/header.php';?>
 
                 <div class="row g-4">
                     <div class="col-md-6">
-                        <img src="img/Foto_Progettazione_Tecnica/progetto1.png"
+                        <img src="img/Foto_Progettazione_Tecnica/progetto1.webp"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Disegno CAD di un componente industriale con viste in sezione e quote">
+                            alt="Disegno CAD di un componente industriale con viste in sezione e quote"
+                            loading="lazy" decoding="async">
                     </div>
                     <div class="col-md-6">
-                        <img src="img/Foto_Progettazione_Tecnica/progetto2.png"
+                        <img src="img/Foto_Progettazione_Tecnica/progetto2.webp"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Tavola tecnica quotata di un cancello metallico a due ante">
+                            alt="Tavola tecnica quotata di un cancello metallico a due ante"
+                            loading="lazy" decoding="async">
                     </div>
                 </div>
             </div>

@@ -1,0 +1,5 @@
+DirectoryIndex index.php index.html
+
+<FilesMatch "^\.tema-admin-auth\.php$">
+    Require all denied
+</FilesMatch>
