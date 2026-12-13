@@ -1,5 +1,6 @@
 <?php 
-$page_title = "Materiali Speciali – TEMA";
+$page_title = "Materiali e Finiture Speciali | TEMA";
+$page_description = "Scopri le finiture TEMA in acciaio inox, corten e ottone, con campioni e combinazioni per progetti e componenti su misura.";
 include 'partials/header.php'; ?>
 
 <!-- HERO -->
@@ -46,7 +47,7 @@ include 'partials/header.php'; ?>
 <!-- IMMAGINE HERO -->
 <div class="container mb-5">
     <img src="img/Foto_Materiali_Speciali/materiali-speciali-hero.png"
-        class="img-fluid rounded shadow-sm" alt="Materiali speciali">
+        class="img-fluid rounded shadow-sm" alt="Campioni e finiture di materiali metallici speciali">
 </div>
 
 <!-- DESCRIZIONE TECNICA -->
@@ -81,39 +82,41 @@ include 'partials/header.php'; ?>
 
                     <!-- Pulsante More/Occhio -->
                     <button
+                        type="button"
                         class="btn btn-light btn-sm position-absolute top-0 end-0 me-2 mt-2"
                         data-bs-toggle="modal"
-                        data-bs-target="#modalInox">
-                        <i class="bi bi-eye"></i>
+                        data-bs-target="#modalInox"
+                        aria-label="Visualizza le finiture dell'acciaio inox">
+                        <i class="bi bi-eye" aria-hidden="true"></i>
                     </button>
 
-                    <h5 class="text-uppercase">Acciaio Inox</h5>
+                    <h3 class="h5 text-uppercase">Acciaio Inox</h3>
                     <p>Finitura Satinato, Lucido e
                         Brunito.<br>Resistente alla corrosione, ideale
                         per ambienti esterni e design moderni.</p>
 
                     <div class="material-swatches mt-3">
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/acciaio/inox-satinato.webp"
-                                alt="Inox Satinato"
-                                onclick="openImgModal(this.src)">
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/acciaio/inox-satinato.webp"
+                                    alt="Campione di acciaio inox satinato" loading="lazy">
+                            </button>
                             <span class="swatch-label">Satinato</span>
                         </div>
 
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/acciaio/inox-lucido.webp"
-                                alt="Inox Lucido"
-                                onclick="openImgModal(this.src)">
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/acciaio/inox-lucido.webp"
+                                    alt="Campione di acciaio inox lucido" loading="lazy">
+                            </button>
                             <span class="swatch-label">Lucido</span>
                         </div>
 
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/acciaio/inox-brunito.webp"
-                                alt="Inox Brunito"
-                                onclick="openImgModal(this.src)">
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/acciaio/inox-brunito.webp"
+                                    alt="Campione di acciaio inox brunito" loading="lazy">
+                            </button>
                             <span class="swatch-label">Brunito</span>
                         </div>
                     </div>
@@ -128,39 +131,41 @@ include 'partials/header.php'; ?>
 
                     <!-- Pulsante More/Occhio -->
                     <button
+                        type="button"
                         class="btn btn-light btn-sm position-absolute top-0 end-0 me-2 mt-2"
                         data-bs-toggle="modal"
-                        data-bs-target="#modalCorten">
-                        <i class="bi bi-eye"></i>
+                        data-bs-target="#modalCorten"
+                        aria-label="Visualizza le finiture dell'acciaio corten">
+                        <i class="bi bi-eye" aria-hidden="true"></i>
                     </button>
 
-                    <h5 class="text-uppercase">Acciaio Corten</h5>
+                    <h3 class="h5 text-uppercase">Acciaio Corten</h3>
                     <p>Materiale vivo, con ossidazione controllata che
                         dona carattere e unicità.</p>
 
                     <div class="material-swatches mt-3">
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/corten/corten1.jpg"
-                                alt="Corten Chiaro"
-                                onclick="openImgModal(this.src)">
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/corten/corten1.jpg"
+                                    alt="Campione di acciaio corten brunito" loading="lazy">
+                            </button>
                             <span class="swatch-label">Brunito</span>
                         </div>
 
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/corten/corten2.webp"
-                                alt="Corten Medio"
-                                onclick="openImgModal(this.src)">
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/corten/corten2.webp"
+                                    alt="Campione di acciaio corten con ossidazione media" loading="lazy">
+                            </button>
                             <span class="swatch-label">Medio</span>
                         </div>
 
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/corten/corten3.webp"
-                                alt="Corten Scuro"
-                                onclick="openImgModal(this.src)">
-                            <span class="swatch-label">Scuro</span>
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/corten/corten3.webp"
+                                    alt="Campione di acciaio corten con patina ossidata" loading="lazy">
+                            </button>
+                            <span class="swatch-label">Patina ossidata</span>
                         </div>
                     </div>
 
@@ -174,39 +179,41 @@ include 'partials/header.php'; ?>
 
                     <!-- Pulsante More/Occhio -->
                     <button
+                        type="button"
                         class="btn btn-light btn-sm position-absolute top-0 end-0 me-2 mt-2"
                         data-bs-toggle="modal"
-                        data-bs-target="#modalOttone">
-                        <i class="bi bi-eye"></i>
+                        data-bs-target="#modalOttone"
+                        aria-label="Visualizza le finiture dell'ottone">
+                        <i class="bi bi-eye" aria-hidden="true"></i>
                     </button>
 
-                    <h5 class="text-uppercase">Ottone</h5>
+                    <h3 class="h5 text-uppercase">Ottone</h3>
                     <p>Finitura Satinato, Lucido e Brunito.<br>Leghe e
                         finiture particolari per progetti esclusivi e
                         personalizzati.</p>
 
                     <div class="material-swatches mt-3">
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/ottone/ottone1.webp"
-                                alt="Ottone Satinato"
-                                onclick="openImgModal(this.src)">
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/ottone/ottone1.webp"
+                                    alt="Campione di ottone satinato" loading="lazy">
+                            </button>
                             <span class="swatch-label">Satinato</span>
                         </div>
 
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/ottone/ottone2.jpg"
-                                alt="Ottone Lucido"
-                                onclick="openImgModal(this.src)">
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/ottone/ottone2.jpg"
+                                    alt="Campione di ottone con finitura ossidata" loading="lazy">
+                            </button>
                             <span class="swatch-label">Ossidato</span>
                         </div>
 
                         <div class="swatch-item text-center">
-                            <img
-                                src="img/Foto_Materiali_Speciali/ottone/ottone-brunito-delabre.webp"
-                                alt="Ottone Brunito"
-                                onclick="openImgModal(this.src)">
+                            <button type="button" class="swatch-preview">
+                                <img src="img/Foto_Materiali_Speciali/ottone/ottone-brunito-delabre.webp"
+                                    alt="Campione di ottone brunito" loading="lazy">
+                            </button>
                             <span class="swatch-label">Brunito</span>
                         </div>
                     </div>
@@ -221,8 +228,7 @@ include 'partials/header.php'; ?>
                 <h2 class="mb-4">Perché scegliere TEMA</h2>
 
                 <ul class="list-group list-group-flush fs-5">
-                    <li class="list-group-item">✔ Materiali
-                        certificati</li>
+                    <li class="list-group-item">✔ Campioni e finiture consultabili</li>
                     <li class="list-group-item">✔ Resistenza agli agenti
                         atmosferici</li>
                     <li class="list-group-item">✔ Finiture di alto
@@ -247,26 +253,23 @@ include 'partials/header.php'; ?>
             </div>
         </section>
 
-        <!-- Bootstrap JS -->
-        <script
-            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
         <!-- MODAL IMMAGINE -->
-        <div id="imgModal" class="img-modal" onclick="closeImgModal()">
-            <img id="imgModalContent">
+        <div id="materialSampleModal" class="img-modal" role="dialog" aria-modal="true"
+            aria-label="Anteprima campione di materiale" aria-hidden="true" tabindex="-1">
+            <button type="button" class="img-modal-close" aria-label="Chiudi anteprima">&times;</button>
+            <img id="imgModalContent" alt="">
         </div>
 
-        <script src="js/main.js"></script>
         <!-- Modal Acciaio Inox -->
-        <div class="modal fade" id="modalInox" tabindex="-1">
+        <div class="modal fade" id="modalInox" tabindex="-1" aria-hidden="true" aria-labelledby="modalInoxTitle">
             <div class="modal-dialog modal-lg modal-dialog-centered">
                 <div class="modal-content">
 
                     <div class="modal-header">
-                        <h5 class="modal-title">Tavolozze Acciaio
+                        <h5 class="modal-title" id="modalInoxTitle">Tavolozze Acciaio
                             Inox</h5>
                         <button type="button" class="btn-close"
-                            data-bs-dismiss="modal"></button>
+                            data-bs-dismiss="modal" aria-label="Chiudi"></button>
                     </div>
 
                     <div class="modal-body">
@@ -276,7 +279,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_inox/acciaio-brunito2.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Acciaio
                                     Brunito</p>
@@ -286,7 +289,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_inox/acciaio-brunito3.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Acciaio
                                     Brunito</p>
@@ -296,7 +299,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_inox/acciaio-brunito4.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Tipi
                                     Acciaio</p>
@@ -310,15 +313,15 @@ include 'partials/header.php'; ?>
         </div>
 
         <!-- Modal Acciaio Corten -->
-        <div class="modal fade" id="modalCorten" tabindex="-1">
+        <div class="modal fade" id="modalCorten" tabindex="-1" aria-hidden="true" aria-labelledby="modalCortenTitle">
             <div class="modal-dialog modal-lg modal-dialog-centered">
                 <div class="modal-content">
 
                     <div class="modal-header">
-                        <h5 class="modal-title">Tavolozze Acciaio
+                        <h5 class="modal-title" id="modalCortenTitle">Tavolozze Acciaio
                             Corten</h5>
                         <button type="button" class="btn-close"
-                            data-bs-dismiss="modal"></button>
+                            data-bs-dismiss="modal" aria-label="Chiudi"></button>
                     </div>
 
                     <div class="modal-body">
@@ -328,7 +331,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_corten/tavolozzaCorten.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Ossidazione
                                     Leggera</p>
@@ -338,7 +341,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_corten/corten-ossidazione-media.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Ossidazione
                                     Media</p>
@@ -348,7 +351,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_corten/corten-ossidazione-profonda.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Ossidazione
                                     Profonda</p>
@@ -362,14 +365,14 @@ include 'partials/header.php'; ?>
         </div>
 
         <!-- Modal Ottone -->
-        <div class="modal fade" id="modalOttone" tabindex="-1">
+        <div class="modal fade" id="modalOttone" tabindex="-1" aria-hidden="true" aria-labelledby="modalOttoneTitle">
             <div class="modal-dialog modal-lg modal-dialog-centered">
                 <div class="modal-content">
 
                     <div class="modal-header">
-                        <h5 class="modal-title">Tavolozze Ottone</h5>
+                        <h5 class="modal-title" id="modalOttoneTitle">Tavolozze Ottone</h5>
                         <button type="button" class="btn-close"
-                            data-bs-dismiss="modal"></button>
+                            data-bs-dismiss="modal" aria-label="Chiudi"></button>
                     </div>
 
                     <div class="modal-body">
@@ -379,7 +382,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_ottone/ottone-extra-satinato.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Extra
                                     Satinato</p>
@@ -389,7 +392,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_ottone/ottone-ossidato.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Ossidato</p>
                             </div>
@@ -398,7 +401,7 @@ include 'partials/header.php'; ?>
                                 <div class="modal-swatch-box">
                                     <img
                                         src="img/Foto_Materiali_Speciali/modal_ottone/ottone-brunito-scuro.webp"
-                                        class="modal-swatch">
+                                        class="modal-swatch" alt="" loading="lazy">
                                 </div>
                                 <p class="text-center mt-1">Brunito
                                     Scuro</p>

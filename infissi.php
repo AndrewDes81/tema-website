@@ -1,13 +1,14 @@
 <?php 
-$page_title = "Infissi – TEMA";
+$page_title = "Infissi in Acciaio e Alluminio | TEMA";
+$page_description = "Infissi su misura in acciaio e alluminio, con profili sottili e finiture curate. Scopri materiali e soluzioni TEMA.";
 include 'partials/header.php'; ?>
 
     <!-- HERO -->
     <header class="py-5 mt-4">
         <div class="container text-center">
             <h1 class="fw-bold text-uppercase">Infissi</h1>
-            <p class="lead">Soluzioni in acciaio e alluminio progettate per
-                garantire luminosità, isolamento e linee essenziali.</p>
+            <p class="lead">Soluzioni in acciaio e alluminio progettate con
+                attenzione a luminosità, isolamento e linee essenziali.</p>
         </div>
     </header>
     <section class="py-4 bg-light border-bottom">
@@ -43,7 +44,7 @@ include 'partials/header.php'; ?>
 
     <!-- IMMAGINE HERO -->
     <div class="container mb-5">
-        <img src="img/Foto_Infissi/infissi-hero.png" class="img-fluid rounded shadow-sm" alt="Infissi in acciaio">
+        <img src="img/Foto_Infissi/infissi-hero.png" class="img-fluid rounded shadow-sm" alt="Infissi metallici progettati per ambienti contemporanei">
     </div>
 
     <!-- DESCRIZIONE TECNICA -->
@@ -52,11 +53,10 @@ include 'partials/header.php'; ?>
             <h2 class="mb-3">Descrizione tecnica</h2>
             <p class="lead">
                 Gli infissi in acciaio e alluminio TEMA sono progettati per
-                garantire massima luminosità,
-                profili sottili, isolamento termico e acustico, resistenza
-                agli agenti atmosferici e una
-                durata nel tempo superiore rispetto ai materiali
-                tradizionali.
+                valorizzare la luminosità con profili sottili. La scelta
+                dei materiali e delle soluzioni tiene conto delle esigenze
+                di isolamento termico e acustico e dell’esposizione agli
+                agenti atmosferici.
             </p>
         </div>
     </section>
@@ -69,7 +69,7 @@ include 'partials/header.php'; ?>
             <div class="row g-4">
                 <div class="col-md-4">
                     <div class="p-4 border rounded shadow-sm h-100">
-                        <h5 class="text-uppercase">Acciaio</h5>
+                        <h3 class="h5 text-uppercase">Acciaio</h3>
                         <p>Massima resistenza, profili sottili, ideale per
                             design moderni e minimalisti.</p>
                     </div>
@@ -77,7 +77,7 @@ include 'partials/header.php'; ?>
 
                 <div class="col-md-4">
                     <div class="p-4 border rounded shadow-sm h-100">
-                        <h5 class="text-uppercase">Alluminio</h5>
+                        <h3 class="h5 text-uppercase">Alluminio</h3>
                         <p>Leggero, isolante, disponibile in diverse
                             finiture e colorazioni.</p>
                     </div>
@@ -85,7 +85,7 @@ include 'partials/header.php'; ?>
 
                 <div class="col-md-4">
                     <div class="p-4 border rounded shadow-sm h-100">
-                        <h5 class="text-uppercase">Finiture</h5>
+                        <h3 class="h5 text-uppercase">Finiture</h3>
                         <p>Verniciature a polvere, satinature e trattamenti
                             anticorrosione.</p>
                     </div>
@@ -102,15 +102,15 @@ include 'partials/header.php'; ?>
             <div class="row g-4">
                 <div class="col-md-4">
                     <img src="img/Foto_Infissi/infisso1.png" class="img-fluid rounded shadow-sm lavori-img"
-                        alt="Infisso 1">
+                        alt="Vetrata interna con telaio metallico e traversi geometrici">
                 </div>
                 <div class="col-md-4">
                     <img src="img/Foto_Infissi/infisso2.png" class="img-fluid rounded shadow-sm lavori-img"
-                        alt="Infisso 2">
+                        alt="Porta vetrata ad arco con profili neri in un ambiente in pietra">
                 </div>
                 <div class="col-md-4">
                     <img src="img/Foto_Infissi/infisso3.png" class="img-fluid rounded shadow-sm lavori-img"
-                        alt="Infisso 3">
+                        alt="Serramento metallico ad arco a tutta altezza">
                 </div>
             </div>
         </div>

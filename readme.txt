@@ -41,3 +41,5 @@ Per funzionare bisogna però creare una posta su Aruba:
  A.DeSantis - 06/12/2026 ************ ok fin qui tutto fatto e pushato su git*************
 
  ------------------------------------------------------------------
+ 12/12/2026
+ sistemato "coockie e Privacy"

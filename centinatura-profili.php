@@ -1,13 +1,14 @@
 <?php
-$page_title = "Centinatura Profili – TEMA";
+$page_title = "Centinatura Profili Metallici | TEMA";
+$page_description = "Centinatura di profili tubolari, piatti e strutturali in acciaio, inox e corten, con raggi definiti dal progetto.";
 include 'partials/header.php'; ?>
 
     <!-- HERO TITOLO -->
     <header class="py-5 mt-4">
         <div class="container text-center">
             <h1 class="fw-bold text-uppercase">Centinatura Profili</h1>
-            <p class="lead">Curve perfette, precisione millimetrica e
-                lavorazioni professionali su acciaio, inox e corten.</p>
+            <p class="lead">Profili curvati su misura, con raggi definiti dal
+                progetto e lavorazioni in acciaio, inox e corten.</p>
         </div>
     </header>
     <section class="py-4 bg-light border-bottom">
@@ -44,7 +45,7 @@ include 'partials/header.php'; ?>
     <!-- IMMAGINE HERO -->
     <div class="container mb-5">
         <img src="img/Foto_Centinature_Profili/centinatura-hero1.png" class="img-fluid rounded shadow-sm"
-            alt="Centinatura profili">
+            alt="Profili metallici curvati per una struttura su misura">
     </div>
 
     <!-- INTRODUZIONE -->
@@ -53,11 +54,10 @@ include 'partials/header.php'; ?>
             <h2 class="mb-3">Cos’è la centinatura profili</h2>
             <p class="lead">
                 La centinatura è una lavorazione tecnica che permette di
-                curvare profili metallici mantenendo resistenza,
-                continuità e pulizia estetica. TEMA realizza centinature su
-                acciaio, inox e corten con macchinari professionali,
-                garantendo risultati perfetti anche su piccoli raggi e su
-                profili tubolari, piatti e strutturali.
+                curvare profili metallici secondo le geometrie richieste.
+                TEMA realizza centinature su acciaio, inox e corten per
+                profili tubolari, piatti e strutturali; raggi e dimensioni
+                vengono definiti in base al progetto.
             </p>
         </div>
     </section>
@@ -67,18 +67,16 @@ include 'partials/header.php'; ?>
         <div class="container">
             <h2 class="mb-4">Punti di forza</h2>
             <ul class="list-group list-group-flush fs-5">
-                <li class="list-group-item">✔ Curve uniformi e senza
-                    deformazioni</li>
+                <li class="list-group-item">✔ Raggi di curvatura definiti in
+                    base al progetto</li>
                 <li class="list-group-item">✔ Raggi personalizzati in base
                     al progetto</li>
                 <li class="list-group-item">✔ Centinatura di profili
                     tubolari, piatti e strutturali</li>
                 <li class="list-group-item">✔ Lavorazioni su acciaio, inox e
                     corten</li>
-                <li class="list-group-item">✔ Precisione per infissi,
+                <li class="list-group-item">✔ Lavorazioni per infissi,
                     pergolati, archi e strutture</li>
-                <li class="list-group-item">✔ Finiture pulite pronte per
-                    verniciatura o montaggio</li>
             </ul>
         </div>
     </section>
@@ -86,31 +84,29 @@ include 'partials/header.php'; ?>
     <!-- GALLERIA -->
     <section class="py-5">
         <div class="container">
-            <h2 class="mb-4">Tecnologia e competenze</h2>
-
             <h2 class="mb-4">Le nostre competenze</h2>
 
-                <p class="lead mb-4">Tecnologia, esperienza e attenzione ai dettagli per trasformare ogni progetto in una struttura solida e precisa.</p>
+                <p class="lead mb-4">Tecnologia e attenzione ai dettagli per trasformare ogni progetto in una struttura solida e precisa.</p>
 
             <div class="row g-4">
                 <div class="col-md-4">
                     
                     <img src="img/Foto_Centinature_Profili/centinatura1.png"
-                        class="img-fluid rounded shadow-sm lavori-img" alt="Centinatura profili acciaio">
+                        class="img-fluid rounded shadow-sm lavori-img" alt="Profili metallici con diverse sezioni, alcuni curvati">
                         
                         
                     <div class="work-info-box mt-3">
 
                         <div class="work-header">
                             <div class="work-icon">
-                                <img src="img/icona-profilo-curvato.svg" alt="Icona profilo curvato">
+                                <img src="img/icona-profilo-curvato.svg" alt="">
                             </div>
 
-                            <h5 class="work-title">PROFILI CURVATI</h5>
+                            <h3 class="work-title">PROFILI CURVATI</h3>
                         </div>
 
                         <p class="work-desc">
-                            Cura artigianale e macchinari avanzati per curvature perfette e costanti.
+                            Lavorazioni curate per seguire le geometrie e i raggi indicati nel progetto.
                         </p>
                     </div>
                         
@@ -119,15 +115,15 @@ include 'partials/header.php'; ?>
 
                 <div class="col-md-4">
                     <img src="img/Foto_Centinature_Profili/centinatura2.jpg"
-                        class="img-fluid rounded shadow-sm lavori-img" alt="Profilo curvato inox">
+                        class="img-fluid rounded shadow-sm lavori-img" alt="Struttura reticolare metallica ad arco">
                         <div class="work-info-box mt-3">
 
                         <div class="work-header">
                             <div class="work-icon">
-                                <img src="img/icona-arco.svg" alt="Icona arco">
+                                <img src="img/icona-arco.svg" alt="">
                             </div>
 
-                            <h5 class="work-title">STRUTTURE SU MISURA</h5>
+                            <h3 class="work-title">STRUTTURE SU MISURA</h3>
                         </div>
 
                         <p class="work-desc">
@@ -139,19 +135,19 @@ include 'partials/header.php'; ?>
                 
                 <div class="col-md-4">
                     <img src="img/Foto_Centinature_Profili/centinatura3.jpg"
-                        class="img-fluid rounded shadow-sm lavori-img" alt="Curvatura profili tubolari">
+                        class="img-fluid rounded shadow-sm lavori-img" alt="Lavorazione laser su profilo metallico con scintille">
                     <div class="work-info-box mt-3">
 
                         <div class="work-header">
                             <div class="work-icon">
-                                <img src="img/icona-saldatura.svg" alt="Icona saldatura">
+                                <i class="bi bi-bullseye" aria-hidden="true"></i>
                             </div>
 
-                            <h5 class="work-title">SALDATURA CERTIFICATA</h5>
+                            <h3 class="work-title">LAVORAZIONI DI PRECISIONE</h3>
                         </div>
 
                         <p class="work-desc">
-                            Saldature precise e certificate per garantire massima resistenza e qualità.
+                            Lavorazioni di profili e lamiere secondo le geometrie del progetto.
                         </p>
                     </div>
                 </div>

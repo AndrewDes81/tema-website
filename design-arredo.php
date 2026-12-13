@@ -1,5 +1,6 @@
 <?php 
-$page_title = "Design & Arredo – TEMA";
+$page_title = "Design e Arredo su Misura | TEMA";
+$page_description = "Progettiamo arredi e complementi in metallo su misura, integrando legno, vetro e materiali selezionati per i tuoi ambienti.";
 include 'partials/header.php'; ?>
 
         <!-- HERO -->
@@ -45,7 +46,7 @@ include 'partials/header.php'; ?>
         <!-- IMMAGINE HERO -->
         <div class="container mb-5">
             <img src="img/Foto_Design_Arredo/design-arredo-hero.webp"
-                class="img-fluid rounded shadow-sm" alt="Design e Arredo">
+                class="img-fluid rounded shadow-sm" alt="Arredo in metallo su misura in un ambiente interno">
         </div>
 
         <!-- DESCRIZIONE TECNICA -->
@@ -56,7 +57,7 @@ include 'partials/header.php'; ?>
                     Il design su misura permette di creare arredi unici,
                     combinando metallo, legno, vetro e materiali
                     pregiati. Ogni elemento viene progettato per integrarsi
-                    perfettamente negli ambienti, valorizzando
+                    negli ambienti, valorizzando
                     linee, volumi e funzionalità.
                 </p>
             </div>
@@ -70,15 +71,15 @@ include 'partials/header.php'; ?>
                 <div class="row g-4">
                     <div class="col-md-4">
                         <div class="p-4 border rounded shadow-sm h-100">
-                            <h5 class="text-uppercase">Metallo + Legno</h5>
-                            <p>Perfetto per arredi moderni con un tocco caldo e
+                            <h3 class="h5 text-uppercase">Metallo + Legno</h3>
+                            <p>Una combinazione adatta ad arredi moderni con un tocco caldo e
                                 naturale.</p>
                         </div>
                     </div>
 
                     <div class="col-md-4">
                         <div class="p-4 border rounded shadow-sm h-100">
-                            <h5 class="text-uppercase">Metallo + Vetro</h5>
+                            <h3 class="h5 text-uppercase">Metallo + Vetro</h3>
                             <p>Ideale per complementi eleganti e
                                 minimalisti.</p>
                         </div>
@@ -86,8 +87,8 @@ include 'partials/header.php'; ?>
 
                     <div class="col-md-4">
                         <div class="p-4 border rounded shadow-sm h-100">
-                            <h5 class="text-uppercase">Metallo + Materiali
-                                Pregiati</h5>
+                            <h3 class="h5 text-uppercase">Metallo + Materiali
+                                Pregiati</h3>
                             <p>Soluzioni esclusive per ambienti di alto
                                 livello.</p>
                         </div>
@@ -105,17 +106,17 @@ include 'partials/header.php'; ?>
                     <div class="col-md-4">
                         <img src="img/Foto_Design_Arredo/arredo1.png"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Arredo 1">
+                            alt="Consolle in metallo dal disegno geometrico in un interno">
                     </div>
                     <div class="col-md-4">
                         <img src="img/Foto_Design_Arredo/arredo2.png"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Arredo 2">
+                            alt="Libreria metallica a parete con ripiani e vani espositivi">
                     </div>
                     <div class="col-md-4">
                         <img src="img/Foto_Design_Arredo/arredo3.png"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Arredo 3">
+                            alt="Isola da cucina con struttura geometrica in metallo">
                     </div>
                 </div>
             </div>

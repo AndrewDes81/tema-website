@@ -1,5 +1,6 @@
 <?php 
-$page_title = "Progettazione Tecnica – TEMA";
+$page_title = "Progettazione Tecnica e CAD | TEMA";
+$page_description = "Progettazione tecnica con disegni CAD, modelli 3D e scansioni laser per strutture metalliche, infissi e arredi su misura.";
 include 'partials/header.php';?>
 
         <!-- HERO -->
@@ -95,15 +96,15 @@ include 'partials/header.php';?>
                 <div class="row g-4">
                     <div class="col-md-4">
                         <div class="p-4 border rounded shadow-sm h-100">
-                            <h5 class="text-uppercase">Strutture Metalliche</h5>
+                            <h3 class="h5 text-uppercase">Strutture Metalliche</h3>
                             <p>Progetti tecnici per strutture leggere e pesanti,
-                                certificati e completi.</p>
+                                con tavole e dettagli costruttivi.</p>
                         </div>
                     </div>
 
                     <div class="col-md-4">
                         <div class="p-4 border rounded shadow-sm h-100">
-                            <h5 class="text-uppercase">Infissi</h5>
+                            <h3 class="h5 text-uppercase">Infissi</h3>
                             <p>Disegni precisi per infissi su misura, con
                                 dettagli tecnici e sezioni.</p>
                         </div>
@@ -111,7 +112,7 @@ include 'partials/header.php';?>
 
                     <div class="col-md-4">
                         <div class="p-4 border rounded shadow-sm h-100">
-                            <h5 class="text-uppercase">Arredi e Complementi</h5>
+                            <h3 class="h5 text-uppercase">Arredi e Complementi</h3>
                             <p>Progetti di design per arredi moderni,
                                 combinazioni di materiali e finiture.</p>
                         </div>
@@ -126,20 +127,15 @@ include 'partials/header.php';?>
                 <h2 class="mb-4">Lavori realizzati</h2>
 
                 <div class="row g-4">
-                    <div class="col-md-4">
+                    <div class="col-md-6">
                         <img src="img/Foto_Progettazione_Tecnica/progetto1.png"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Progetto 1">
+                            alt="Disegno CAD di un componente industriale con viste in sezione e quote">
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-6">
                         <img src="img/Foto_Progettazione_Tecnica/progetto2.png"
                             class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Progetto 2">
-                    </div>
-                    <div class="col-md-4">
-                        <img src="img/Foto_Progettazione_Tecnica/progetto2.png"
-                            class="img-fluid rounded shadow-sm lavori-img"
-                            alt="Progetto 3">
+                            alt="Tavola tecnica quotata di un cancello metallico a due ante">
                     </div>
                 </div>
             </div>
@@ -155,7 +151,7 @@ include 'partials/header.php';?>
                     <li class="list-group-item">✔ Disegni CAD e modelli 3D</li>
                     <li class="list-group-item">✔ Analisi strutturali</li>
                     <li class="list-group-item">✔ Soluzioni su misura</li>
-                    <li class="list-group-item">✔ Affidabilità e competenza</li>
+                    <li class="list-group-item">✔ Tavole tecniche e dettagli costruttivi</li>
                 </ul>
             </div>
         </section>

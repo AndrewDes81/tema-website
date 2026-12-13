@@ -17,12 +17,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email = $formValues['email'];
     $telefono = $formValues['telefono'];
     $messaggio = $formValues['messaggio'];
+    $telefonoCifre = preg_replace('/\D+/', '', $telefono);
 
     if (
-        preg_match('/^.{2,}$/us', $nome) !== 1 ||
+        preg_match('/^.{2,100}$/us', $nome) !== 1 ||
+        strlen($email) > 254 ||
         !filter_var($email, FILTER_VALIDATE_EMAIL) ||
-        !preg_match('/^[0-9]{7,15}$/', $telefono) ||
-        preg_match('/^.{10,}$/us', $messaggio) !== 1
+        preg_match('/^\+?[0-9\s().-]{6,29}$/', $telefono) !== 1 ||
+        strlen($telefonoCifre) < 7 ||
+        strlen($telefonoCifre) > 15 ||
+        preg_match('/^.{10,3000}$/us', $messaggio) !== 1
     ) {
         $formStatus = 'invalid';
     } else {
@@ -50,7 +54,8 @@ $escape = static function ($value) {
     return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 };
 
-$page_title = "Contatti – TEMA";
+$page_title = "Contatti | TEMA";
+$page_description = "Contatta TEMA per informazioni, consulenze e preventivi su infissi, arredi e lavorazioni metalliche su misura.";
 include 'partials/header.php'; ?>
 
         <!-- HERO -->
@@ -65,7 +70,7 @@ include 'partials/header.php'; ?>
       <!-- SEZIONE CONTATTI PREMIUM -->
 <section class="py-5">
     <div class="container">
-        <div class="row g-5">
+        <div class="row g-4 gy-5">
 
             <!-- COLONNA SINISTRA: BOX CONTATTI PREMIUM -->
             <div class="col-lg-4">
@@ -75,9 +80,9 @@ include 'partials/header.php'; ?>
 
                     <!-- INDIRIZZO -->
                     <div class="contact-line mb-4 d-flex align-items-start">
-                        <i class="bi bi-geo-alt contact-icon-thin me-3"></i>
+                        <i class="bi bi-geo-alt contact-icon-thin me-3" aria-hidden="true"></i>
                         <div>
-                            <h5 class="fw-bold mb-1">Sede</h5>
+                            <h3 class="h5 fw-bold mb-1">Sede</h3>
                             <p class="text-muted mb-0">Zona Artigianale,</p>
                             <p class="text-muted mb-0">72020 - Erchie (BRINDISI)</p>
                             <p class="text-muted mb-0">Italia</p>
@@ -86,27 +91,20 @@ include 'partials/header.php'; ?>
 
                     <!-- TELEFONO -->
                     <div class="contact-line mb-4 d-flex align-items-start">
-                        <i class="bi bi-telephone contact-icon-thin me-3"></i>
+                        <i class="bi bi-telephone contact-icon-thin me-3" aria-hidden="true"></i>
                         <div>
-                            <h5 class="fw-bold mb-1">Telefono</h5>
-                            <p class="text-muted mb-0">+39 339 3904686</p>
+                            <h3 class="h5 fw-bold mb-1">Telefono</h3>
+                            <p class="text-muted mb-0"><a class="contact-detail-link" href="tel:+393393904686">+39 339 3904686</a></p>
                         </div>
                     </div>
 
                     <!-- EMAIL -->
                     <div class="contact-line mb-4 d-flex align-items-start">
-                        <i class="bi bi-envelope contact-icon-thin me-3"></i>
+                        <i class="bi bi-envelope contact-icon-thin me-3" aria-hidden="true"></i>
                         <div>
-                            <h5 class="fw-bold mb-1">Email</h5>
-                            <p class="text-muted mb-0">infotema.ap@gmail.com</p>
+                            <h3 class="h5 fw-bold mb-1">Email</h3>
+                            <p class="text-muted mb-0"><a class="contact-detail-link" href="mailto:infotema.ap@gmail.com">infotema.ap@gmail.com</a></p>
                         </div>
-                    </div>
-
-                    <!-- SOCIAL -->
-                    <div class="mt-4">
-                        <a href="#" class="social-icon-thin me-3"><i class="bi bi-facebook"></i></a>
-                        <a href="#" class="social-icon-thin"><i class="bi bi-instagram"></i></a>
-                        <a href="#" class="social-icon-thin ms-3"><i class="bi bi-linkedin"></i></a>
                     </div>
 
                 </div>
@@ -121,31 +119,36 @@ include 'partials/header.php'; ?>
                     <form id="contattiForm" method="post" action="contatti.php" novalidate>
 
                         <div class="mb-3">
-                            <label class="form-label">Nome e Cognome *</label>
-                            <input type="text" class="form-control elegant-input" id="nome" name="nome" value="<?= $escape($formValues['nome']) ?>" required>
-                            <div class="invalid-feedback">Inserisci il tuo nome.</div>
+                            <label class="form-label" for="nome">Nome e Cognome *</label>
+                            <input type="text" class="form-control elegant-input" id="nome" name="nome" value="<?= $escape($formValues['nome']) ?>" autocomplete="name" minlength="2" maxlength="100" aria-describedby="nomeFeedback" required>
+                            <div class="invalid-feedback" id="nomeFeedback">Inserisci nome e cognome (almeno 2 caratteri).</div>
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label">Email *</label>
-                            <input type="email" class="form-control elegant-input" id="email" name="email" value="<?= $escape($formValues['email']) ?>" required>
-                            <div class="invalid-feedback">Inserisci una email valida.</div>
+                            <label class="form-label" for="email">Email *</label>
+                            <input type="email" class="form-control elegant-input" id="email" name="email" value="<?= $escape($formValues['email']) ?>" autocomplete="email" maxlength="254" aria-describedby="emailFeedback" required>
+                            <div class="invalid-feedback" id="emailFeedback">Inserisci un indirizzo email valido.</div>
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label">Telefono *</label>
-                            <input type="tel" class="form-control elegant-input" id="telefono" name="telefono" value="<?= $escape($formValues['telefono']) ?>" required>
-                            <div class="invalid-feedback">Inserisci un numero di telefono valido.</div>
+                            <label class="form-label" for="telefono">Telefono *</label>
+                            <input type="tel" class="form-control elegant-input" id="telefono" name="telefono" value="<?= $escape($formValues['telefono']) ?>" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="Es. +39 339 3904686" aria-describedby="telefonoFeedback" required>
+                            <div class="invalid-feedback" id="telefonoFeedback">Inserisci un numero valido di 7-15 cifre. Puoi usare +, spazi, parentesi e trattini.</div>
                         </div>
 
                         <div class="mb-3">
-                            <label class="form-label">Messaggio *</label>
-                            <textarea class="form-control elegant-input" id="messaggio" name="messaggio" rows="4" required><?= $escape($formValues['messaggio']) ?></textarea>
-                            <div class="invalid-feedback">Il messaggio deve contenere almeno 10 caratteri.</div>
+                            <label class="form-label" for="messaggio">Messaggio *</label>
+                            <textarea class="form-control elegant-input" id="messaggio" name="messaggio" rows="4" minlength="10" maxlength="3000" aria-describedby="messaggioFeedback" required><?= $escape($formValues['messaggio']) ?></textarea>
+                            <div class="invalid-feedback" id="messaggioFeedback">Il messaggio deve contenere da 10 a 3000 caratteri.</div>
                         </div>
+
+                        <p class="small text-muted mb-3">
+                            Useremo i dati inseriti per rispondere alla tua richiesta.
+                            Consulta la <a href="privacy-policy.php">Privacy Policy</a>.
+                        </p>
 
                         <button type="submit" class="btn btn-dark px-4 py-2 rounded-3">
-                            <i class="bi bi-send me-2"></i> Invia
+                            <i class="bi bi-send me-2" aria-hidden="true"></i> Invia richiesta
                         </button>
 
                     </form>
@@ -174,11 +177,21 @@ include 'partials/header.php'; ?>
         <div class="mt-5">
             <h3 class="fw-bold mb-3">Dove siamo</h3>
 
-            <!-- VERSIONE CORRETTA -->
             <div class="map-box ratio ratio-16x9">
                 <iframe
-                    src="https://www.google.com/maps?q=Erchie+Zona+Artigianale&output=embed"
+                    src="https://www.google.com/maps?q=40.44146164622525%2C17.72125121354723&z=17&output=embed"
+                    title="Mappa della sede TEMA a Erchie"
                     style="border:0;" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <div class="d-flex flex-column flex-sm-row gap-2 mt-3">
+                <a class="btn btn-primary" target="_blank" rel="noopener noreferrer"
+                    href="https://www.google.com/maps/dir/?api=1&destination=40.44146164622525%2C17.72125121354723">
+                    <i class="bi bi-signpost-2 me-2" aria-hidden="true"></i>Indicazioni stradali
+                </a>
+                <a class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer"
+                    href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=40.44146164622525%2C17.72125121354723">
+                    <i class="bi bi-person-walking me-2" aria-hidden="true"></i>Vedi Street View
+                </a>
             </div>
         </div>
 

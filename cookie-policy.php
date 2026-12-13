@@ -1,5 +1,6 @@
 <?php
 $page_title = "Cookie Policy - TEMA";
+$page_description = "Informazioni sui cookie e sui servizi integrati nel sito TEMA, con indicazioni su come gestire i cookie tramite il browser.";
 include 'partials/header.php';
 ?>
 

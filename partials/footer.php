@@ -1,3 +1,5 @@
+        </main>
+
 <!-- FOOTER -->
         <footer class="footer-tema bg-dark text-white pt-5 pb-3">
         <div class="container">
@@ -14,8 +16,8 @@
                 <!-- COLONNA 2: CONTATTI -->
                 <div class="col-lg-4 mb-4">
                     <h5 class="fw-bold mb-3">Contatti</h5>
-                    <p class="mb-1">Tel: +39 339 3904686</p>
-                    <p class="mb-1">Email: infotema.ap@gmail.com</p>
+                    <p class="mb-1">Tel: <a href="tel:+393393904686" class="footer-link">+39 339 3904686</a></p>
+                    <p class="mb-1">Email: <a href="mailto:infotema.ap@gmail.com" class="footer-link">infotema.ap@gmail.com</a></p>
                     <p class="mb-1">P.IVA: 03456540735</p>
                 </div>
 
@@ -38,7 +40,7 @@
     </footer>
         <script
             src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="js/main.js"></script>
+        <script src="js/main.js?v=2"></script>
 
     </body>
 </html>

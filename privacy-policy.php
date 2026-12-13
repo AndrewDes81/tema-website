@@ -1,5 +1,6 @@
 <?php
 $page_title = "Privacy Policy - TEMA";
+$page_description = "Informativa sul trattamento dei dati personali raccolti tramite il sito TEMA, incluse le richieste inviate attraverso la pagina Contatti.";
 include 'partials/header.php';
 ?>
 
